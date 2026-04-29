@@ -1,0 +1,13 @@
+{
+  "name": "vllm-vscode-proxy",
+  "version": "1.0.0",
+  "description": "Dual-surface proxy that exposes Ollama-compatible and OpenAI-compatible endpoints backed by vLLM",
+  "main": "proxy.js",
+  "scripts": {
+    "start": "node proxy.js",
+    "dev": "node proxy.js --port 30002 --vllm-url http://localhost:30001",
+    "ollama": "node proxy.js --port 11434 --vllm-url http://localhost:30001"
+  },
+  "keywords": ["vllm", "vscode", "proxy", "ollama", "streaming"],
+  "license": "MIT"
+}
