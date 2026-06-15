@@ -1,6 +1,6 @@
 {
   "name": "vllm-vscode-proxy",
-  "version": "1.0.0",
+  "version": "1.6.1",
   "description": "Dual-surface proxy that exposes Ollama-compatible and OpenAI-compatible endpoints backed by vLLM",
   "main": "proxy.js",
   "scripts": {
